@@ -122,8 +122,6 @@ def verify_token(token: str):
     except:
         return None
 
-from typing import Optional
-
 async def get_current_user(authorization: Optional[str] = Header(None)):
     if not authorization:
         raise HTTPException(status_code=401, detail="Not authenticated")
