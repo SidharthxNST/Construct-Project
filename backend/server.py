@@ -213,8 +213,8 @@ async def create_transaction(transaction_data: TransactionCreate, request: Reque
     return transaction
 
 @api_router.get("/transactions", response_model=List[Transaction])
-async def get_transactions(authorization: str = None, limit: int = 50):
-    user = await get_current_user(authorization)
+async def get_transactions(request: Request, limit: int = 50):
+    user = await get_current_user(request)
     transactions = await db.transactions.find({"user_id": user.id}, {"_id": 0}).sort("date", -1).limit(limit).to_list(limit)
     
     for t in transactions:
