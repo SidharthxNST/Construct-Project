@@ -258,8 +258,8 @@ async def update_monthly_limit(limit: float, request: Request):
 
 # Dashboard Stats
 @api_router.get("/dashboard", response_model=DashboardStats)
-async def get_dashboard_stats(authorization: str = None):
-    user = await get_current_user(authorization)
+async def get_dashboard_stats(request: Request):
+    user = await get_current_user(request)
     
     month_start = datetime.now(timezone.utc).replace(day=1, hour=0, minute=0, second=0, microsecond=0)
     
