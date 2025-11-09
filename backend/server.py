@@ -328,7 +328,7 @@ async def get_insights(insight_req: InsightRequest, request: Request):
     for t in transactions:
         category_breakdown[t['category']] = category_breakdown.get(t['category'], 0) + t['amount']
     
-    context = f"""User spending data for the past {request.period}:
+    context = f"""User spending data for the past {insight_req.period}:
     Total spent: ₹{total:.2f}
     Monthly limit: ₹{user.monthly_limit:.2f}
     Number of transactions: {len(transactions)}
