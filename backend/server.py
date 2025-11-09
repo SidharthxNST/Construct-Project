@@ -122,7 +122,8 @@ def verify_token(token: str):
     except:
         return None
 
-async def get_current_user(authorization: Optional[str] = Header(None)):
+async def get_current_user(request: Request):
+    authorization = request.headers.get("Authorization")
     if not authorization:
         raise HTTPException(status_code=401, detail="Not authenticated")
     token = authorization.replace("Bearer ", "")
