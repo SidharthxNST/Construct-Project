@@ -1,9 +1,9 @@
 {
   "summary": {
-    "tests_passed": 3,
+    "tests_passed": 11,
     "tests_total": 11,
-    "success_rate": 27.27272727272727,
-    "timestamp": "2025-11-09T06:00:37.894058"
+    "success_rate": 100.0,
+    "timestamp": "2025-11-09T06:02:13.928800"
   },
   "detailed_results": [
     {
@@ -11,77 +11,77 @@
       "endpoint": "/api/",
       "success": true,
       "details": "",
-      "timestamp": "2025-11-09T06:00:26.081317"
+      "timestamp": "2025-11-09T06:01:41.192111"
     },
     {
       "test_name": "User Registration",
       "endpoint": "/api/auth/register",
       "success": true,
       "details": "",
-      "timestamp": "2025-11-09T06:00:27.341443"
+      "timestamp": "2025-11-09T06:01:42.457968"
     },
     {
       "test_name": "User Login",
       "endpoint": "/api/auth/login",
       "success": true,
       "details": "",
-      "timestamp": "2025-11-09T06:00:28.613865"
+      "timestamp": "2025-11-09T06:01:43.717807"
     },
     {
       "test_name": "Get User Profile",
       "endpoint": "/api/auth/me",
-      "success": false,
-      "details": "Status: No response",
-      "timestamp": "2025-11-09T06:00:29.652670"
+      "success": true,
+      "details": "",
+      "timestamp": "2025-11-09T06:01:44.760015"
     },
     {
       "test_name": "Create Transaction",
       "endpoint": "/api/transactions",
-      "success": false,
-      "details": "Status: No response",
-      "timestamp": "2025-11-09T06:00:30.691946"
+      "success": true,
+      "details": "",
+      "timestamp": "2025-11-09T06:01:45.811756"
     },
     {
       "test_name": "Get Transactions",
       "endpoint": "/api/transactions",
-      "success": false,
-      "details": "Status: No response",
-      "timestamp": "2025-11-09T06:00:31.743729"
+      "success": true,
+      "details": "Found 1 transactions",
+      "timestamp": "2025-11-09T06:01:46.871791"
     },
     {
       "test_name": "Dashboard Stats",
       "endpoint": "/api/dashboard",
-      "success": false,
-      "details": "Status: No response",
-      "timestamp": "2025-11-09T06:00:32.780298"
+      "success": true,
+      "details": "",
+      "timestamp": "2025-11-09T06:01:47.911939"
     },
     {
       "test_name": "Update Budget Limit",
       "endpoint": "/api/budgets/monthly-limit",
-      "success": false,
-      "details": "Status: No response",
-      "timestamp": "2025-11-09T06:00:33.819781"
+      "success": true,
+      "details": "",
+      "timestamp": "2025-11-09T06:01:48.952591"
     },
     {
       "test_name": "AI Chat",
       "endpoint": "/api/chat",
-      "success": false,
-      "details": "Status: No response",
-      "timestamp": "2025-11-09T06:00:34.856705"
+      "success": true,
+      "details": "",
+      "timestamp": "2025-11-09T06:01:53.619478"
     },
     {
       "test_name": "AI Insights",
       "endpoint": "/api/insights",
-      "success": false,
-      "details": "Status: No response",
-      "timestamp": "2025-11-09T06:00:35.892906"
+      "success": true,
+      "details": "",
+      "timestamp": "2025-11-09T06:02:11.866255"
     },
     {
       "test_name": "Delete Transaction",
-      "endpoint": "/api/transactions/{id}",
-      "success": false,
-      "details": "No transaction ID available",
-      "timestamp": "2025-11-09T06:00:36.893575"
+      "endpoint": "/api/transactions/9e232ff2-b7e7-4688-9b38-07866dd4ad45",
+      "success": true,
+      "details": "",
+      "timestamp": "2025-11-09T06:02:12.927740"
     }
   ]
 }
