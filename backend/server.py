@@ -102,6 +102,11 @@ class DashboardStats(BaseModel):
     top_categories: List[dict]
     recent_transactions: List[Transaction]
 
+# Routes
+@api_router.get("/")
+async def root():
+    return {"message": "FINQUEST API is running"}
+
 # Helper functions
 def create_access_token(data: dict):
     to_encode = data.copy()
