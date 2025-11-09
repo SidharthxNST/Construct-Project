@@ -307,7 +307,7 @@ async def get_dashboard_stats(request: Request):
 async def get_insights(insight_req: InsightRequest, request: Request):
     user = await get_current_user(request)
     
-    if request.period == "week":
+    if insight_req.period == "week":
         start_date = datetime.now(timezone.utc) - timedelta(days=7)
     elif request.period == "month":
         start_date = datetime.now(timezone.utc) - timedelta(days=30)
