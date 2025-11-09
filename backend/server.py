@@ -251,8 +251,8 @@ async def get_budgets(request: Request):
     return budgets
 
 @api_router.put("/budgets/monthly-limit")
-async def update_monthly_limit(limit: float, authorization: str = None):
-    user = await get_current_user(authorization)
+async def update_monthly_limit(limit: float, request: Request):
+    user = await get_current_user(request)
     await db.users.update_one({"id": user.id}, {"$set": {"monthly_limit": limit}})
     return {"message": "Monthly limit updated", "limit": limit}
 
