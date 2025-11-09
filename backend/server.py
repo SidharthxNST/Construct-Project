@@ -180,8 +180,8 @@ async def get_me(request: Request):
 
 # Transaction Routes
 @api_router.post("/transactions", response_model=Transaction)
-async def create_transaction(transaction_data: TransactionCreate, authorization: str = None):
-    user = await get_current_user(authorization)
+async def create_transaction(transaction_data: TransactionCreate, request: Request):
+    user = await get_current_user(request)
     
     transaction = Transaction(
         user_id=user.id,
