@@ -174,8 +174,8 @@ async def login(credentials: UserLogin):
     return {"token": token, "user": User(**user_doc)}
 
 @api_router.get("/auth/me")
-async def get_me(authorization: str = None):
-    user = await get_current_user(authorization)
+async def get_me(request: Request):
+    user = await get_current_user(request)
     return user
 
 # Transaction Routes
