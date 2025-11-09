@@ -360,8 +360,8 @@ async def get_insights(insight_req: InsightRequest, request: Request):
 
 # AI Chat Assistant
 @api_router.post("/chat")
-async def chat_with_ai(message: ChatMessage, authorization: str = None):
-    user = await get_current_user(authorization)
+async def chat_with_ai(message: ChatMessage, request: Request):
+    user = await get_current_user(request)
     
     transactions = await db.transactions.find({"user_id": user.id}, {"_id": 0}).limit(100).to_list(100)
     total_spent = sum(t['amount'] for t in transactions)
