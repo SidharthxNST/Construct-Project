@@ -309,7 +309,7 @@ async def get_insights(insight_req: InsightRequest, request: Request):
     
     if insight_req.period == "week":
         start_date = datetime.now(timezone.utc) - timedelta(days=7)
-    elif request.period == "month":
+    elif insight_req.period == "month":
         start_date = datetime.now(timezone.utc) - timedelta(days=30)
     else:
         start_date = datetime.now(timezone.utc) - timedelta(days=365)
