@@ -1,0 +1,87 @@
+{
+  "summary": {
+    "tests_passed": 3,
+    "tests_total": 11,
+    "success_rate": 27.27272727272727,
+    "timestamp": "2025-11-09T06:00:37.894058"
+  },
+  "detailed_results": [
+    {
+      "test_name": "API Health Check",
+      "endpoint": "/api/",
+      "success": true,
+      "details": "",
+      "timestamp": "2025-11-09T06:00:26.081317"
+    },
+    {
+      "test_name": "User Registration",
+      "endpoint": "/api/auth/register",
+      "success": true,
+      "details": "",
+      "timestamp": "2025-11-09T06:00:27.341443"
+    },
+    {
+      "test_name": "User Login",
+      "endpoint": "/api/auth/login",
+      "success": true,
+      "details": "",
+      "timestamp": "2025-11-09T06:00:28.613865"
+    },
+    {
+      "test_name": "Get User Profile",
+      "endpoint": "/api/auth/me",
+      "success": false,
+      "details": "Status: No response",
+      "timestamp": "2025-11-09T06:00:29.652670"
+    },
+    {
+      "test_name": "Create Transaction",
+      "endpoint": "/api/transactions",
+      "success": false,
+      "details": "Status: No response",
+      "timestamp": "2025-11-09T06:00:30.691946"
+    },
+    {
+      "test_name": "Get Transactions",
+      "endpoint": "/api/transactions",
+      "success": false,
+      "details": "Status: No response",
+      "timestamp": "2025-11-09T06:00:31.743729"
+    },
+    {
+      "test_name": "Dashboard Stats",
+      "endpoint": "/api/dashboard",
+      "success": false,
+      "details": "Status: No response",
+      "timestamp": "2025-11-09T06:00:32.780298"
+    },
+    {
+      "test_name": "Update Budget Limit",
+      "endpoint": "/api/budgets/monthly-limit",
+      "success": false,
+      "details": "Status: No response",
+      "timestamp": "2025-11-09T06:00:33.819781"
+    },
+    {
+      "test_name": "AI Chat",
+      "endpoint": "/api/chat",
+      "success": false,
+      "details": "Status: No response",
+      "timestamp": "2025-11-09T06:00:34.856705"
+    },
+    {
+      "test_name": "AI Insights",
+      "endpoint": "/api/insights",
+      "success": false,
+      "details": "Status: No response",
+      "timestamp": "2025-11-09T06:00:35.892906"
+    },
+    {
+      "test_name": "Delete Transaction",
+      "endpoint": "/api/transactions/{id}",
+      "success": false,
+      "details": "No transaction ID available",
+      "timestamp": "2025-11-09T06:00:36.893575"
+    }
+  ]
+}
