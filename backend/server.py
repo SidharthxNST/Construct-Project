@@ -245,8 +245,8 @@ async def create_budget(budget_data: BudgetLimitCreate, request: Request):
     return budget
 
 @api_router.get("/budgets", response_model=List[BudgetLimit])
-async def get_budgets(authorization: str = None):
-    user = await get_current_user(authorization)
+async def get_budgets(request: Request):
+    user = await get_current_user(request)
     budgets = await db.budgets.find({"user_id": user.id}, {"_id": 0}).to_list(100)
     return budgets
 
