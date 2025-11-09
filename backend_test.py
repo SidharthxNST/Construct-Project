@@ -47,8 +47,10 @@ class FinquestAPITester:
         url = f"{self.api_url}{endpoint}"
         headers = {'Content-Type': 'application/json'}
         
+        # Backend expects auth as query parameter, not header (this is a backend bug)
         if auth_required and self.token:
-            headers['Authorization'] = f'Bearer {self.token}'
+            separator = '&' if '?' in url else '?'
+            url += f"{separator}authorization=Bearer {self.token}"
         
         try:
             if method == 'GET':
