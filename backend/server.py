@@ -122,8 +122,6 @@ def verify_token(token: str):
     except:
         return None
 
-from fastapi import Header
-
 async def get_current_user(authorization: str = Header(None)):
     if not authorization:
         raise HTTPException(status_code=401, detail="Not authenticated")
