@@ -233,8 +233,8 @@ async def delete_transaction(transaction_id: str, request: Request):
 
 # Budget Routes
 @api_router.post("/budgets", response_model=BudgetLimit)
-async def create_budget(budget_data: BudgetLimitCreate, authorization: str = None):
-    user = await get_current_user(authorization)
+async def create_budget(budget_data: BudgetLimitCreate, request: Request):
+    user = await get_current_user(request)
     
     budget = BudgetLimit(
         user_id=user.id,
